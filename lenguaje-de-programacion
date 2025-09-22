@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>herramientas de desarrollo de softweare</title>
+</head>
+<body>
+    <h1>Herramientas para desarrollo de softweare</h1>
+    <h3>Elaborar una tabla donde vengan las herramientas para el desarrollode softweare</h3>
+    <table border="2">
+       </thead><th> <img src="../lenguaje-de-programacion/imagenlenguas/descarga.png" width="100"><th><img src="../lenguaje-de-programacion/imagenlenguas/html5.png" width="100"></th><th><img src="../lenguaje-de-programacion/imagenlenguas/c.png" width="100"></th><th><img src="../lenguaje-de-programacion/imagenlenguas/logo-python.png" width="100"></th></tr>
+        <tr><td>Se ejecuta directamente en el navegador del usuario y complementa a HTML </td><td>es la versión actual y estándar del lenguaje de marcado (HTML) que define la estructura y el contenido de una página web</td><td>lenguaje de programación moderno, de propósito general, orientado a objetos y con seguridad de tipos</td><td>lenguaje de programación de alto nivel, interpretado, de propósito general, y muy popular por su sintaxis clara y legible</td></tr>
+        <tr><td><a href="https://developer.mozilla.org/es/docs/Web/JavaScript/Guide">manual JavaScript</a></td><td><a href="https://lenguajehtml.com/html/">manual de html</a></td><td><a href="https://desarrolloweb.com/manuales/manual-c-sharp"> manual c#</a></td><td><a href="https://docs.python.org/es/3/tutorial/"> manual de python</a></td></tr>
+        </thead><th> <img src="../lenguaje-de-programacion/imagenlenguas/nosql.png" width="100"><th><img src="../lenguaje-de-programacion/imagenlenguas/perl.jpg" width="100"></th><th><img src="../lenguaje-de-programacion/imagenlenguas/rust.png" width="100"></th><th><img src="../lenguaje-de-programacion/imagenlenguas/sql.png" width="100"></th></tr>
+         <tr><td> bases de datos no relacionales diseñadas para gestionar grandes volúmenes de datos flexibles y no estructurados, que no usan el modelo de tablas de las bases de datos SQL tradicionales</td><td>lenguaje de programación de alto nivel, interpretado y de propósito general</td><td>lenguaje de programación moderno de sistemas que combina el rendimiento y la eficiencia de lenguajes como C++ con la seguridad de memoria y en hilos</td><td>es un lenguaje de programación estándar para administrar bases de datos relacionales, permitiendo crear, modificar y gestionar datos</td></tr>
+        <tr><td><a href="https://coderiksenthil.medium.com/a-comprehensive-guide-to-nosql-databases-and-their-characteristics-f23f37068da3"> manual de nosql</a></td><td><a href="https://perldoc.perl.org/">manual de perl</a></td><td><a href="https://www.rust-lang.org/es/learn"> manual de rust</a></td><td><a href="https://www.w3schools.com/sql/">manual de sql</a></td></tr>
+    </table>
+    <h2>firma del desarrollador:Angel Emilio Cid Villarreal</h2>
+    
+</body>
+</html>
